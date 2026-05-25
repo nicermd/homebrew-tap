@@ -5,13 +5,15 @@ cask "nicermd" do
   url "https://github.com/nicermd/nicermd/releases/download/tauri-v#{version}/Nicer.md_#{version}_universal.dmg"
   name "Nicer.md"
   desc "Zero-server markdown reader with beautiful typography"
-  homepage "https://nicer.md"
+  homepage "https://nicer.md/"
 
   livecheck do
     url "https://github.com/nicermd/nicermd/releases.atom"
     regex(/tauri-v?(\d+(?:\.\d+)+)/i)
     strategy :page_match
   end
+
+  depends_on macos: :catalina
 
   app "Nicer.md.app"
 
