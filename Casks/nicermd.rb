@@ -1,6 +1,6 @@
 cask "nicermd" do
-  version "0.1.22"
-  sha256 "0903910443279a069e84e3d9fdb497baf9027f1f1911ffffc86331ec094afd04"
+  version "0.2.0"
+  sha256 "775e7b24fd67197eb1377a28fd63ba7d689ed0a6ce883de42ffecd5a60bc6748"
 
   url "https://github.com/nicermd/nicermd/releases/download/tauri-v#{version}/Nicer.md_#{version}_universal.dmg"
   name "Nicer.md"
